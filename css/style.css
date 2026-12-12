@@ -509,3 +509,15 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; }
 .cc-actions .btn-ghost:hover { background: rgba(251,248,241,.08); border-color: #FBF8F1; }
 .cc-note { margin: 8px 0 0; font-size: .9rem; line-height: 1.65; color: #9FB0C8; }
 @media (max-width: 560px) { .contact-card { padding: 34px 24px; } .cc-actions .btn { flex: 1 1 auto; } }
+
+/* Final polish */
+.about-grid .eyebrow, .contact-info .eyebrow { color: var(--gold) !important; }
+.callbar { display: none; }
+@media (max-width: 720px) {
+  .callbar { display: grid; grid-template-columns: 1.6fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    background: rgba(14,31,61,.97); border-top: 1px solid rgba(217,190,130,.5); padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); gap: 8px; }
+  .callbar a { display: flex; align-items: center; justify-content: center; min-height: 46px; border-radius: 2px; text-decoration: none; font: 600 .95rem var(--sans); }
+  .callbar a:first-child { background: var(--foil); color: #0E1D36; }
+  .callbar a:last-child { color: #FBF8F1; border: 1px solid rgba(251,248,241,.35); }
+  body { padding-bottom: 70px; }
+}
