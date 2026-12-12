@@ -116,7 +116,7 @@ function sniff(buf) {
 }
 
 /* ---------- Public enquiry form ---------- */
-const SERVICES = ["Bank valuation", "IBBI valuation (IBC / Companies Act)", "LIE / TEV", "Tax valuation", "Other"];
+const SERVICES = ["Bank valuation", "IBBI valuation (IBC / Companies Act)", "LIE / TEV", "Tax valuation", "Collaboration", "Other"];
 
 async function createEnquiry(req, res) {
   rateLimit(req, "enquiry", 8, 60 * 60 * 1000);

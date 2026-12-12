@@ -37,9 +37,24 @@ if (toggle && nav) {
   addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
 }
 
+/* Gentle reveal on scroll */
+document.documentElement.classList.add("js");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); }
+  }), { threshold: 0.08 });
+  $$(".section-head, .services, .about-grid, .banks, .projects, .collab, .steps, .docs, .faq, .contact-grid").forEach(el => { el.classList.add("reveal"); io.observe(el); });
+}
+
 /* Enquiry form */
 const form = $("#enquiryForm");
 if (form) {
+  // "Send a collaboration request" picks that option in the form
+  const locLabel = $(".loc-label", form);
+  const syncService = () => { if (locLabel) locLabel.textContent = form.service.value === "Collaboration" ? "Your city" : "Property location"; };
+  form.service.addEventListener("change", syncService);
+  $$("[data-pick]").forEach(a => a.addEventListener("click", () => { form.service.value = a.dataset.pick; syncService(); }));
+
   const msg = $(".form-msg", form);
   const say = (text, kind) => { msg.textContent = text; msg.className = `form-msg ${kind}`; };
   const MB = 1024 * 1024;
