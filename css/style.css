@@ -469,3 +469,18 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; }
 .article h2 { position: relative; padding-left: 18px; }
 .article h2::before { content: ""; position: absolute; left: 0; top: .5em; width: 7px; height: 7px; transform: rotate(45deg); border: 1px solid #C9A961; }
 .cta-box .btn { background: var(--foil); border: 0; color: #0E1D36; }
+
+/* Areas we serve */
+.areas-sec { background: linear-gradient(180deg, var(--paper), #F6F1E6); }
+.areas { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.area { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 44px 40px 36px; text-decoration: none; color: inherit;
+  background: linear-gradient(165deg, #13284A, #0C1A33); border: 1px solid rgba(217,190,130,.5); overflow: hidden; transition: transform .35s, box-shadow .35s; }
+.area::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(217,190,130,.2); pointer-events: none; transition: border-color .35s; }
+.area:hover { transform: translateY(-3px); box-shadow: 0 30px 60px -34px rgba(12,26,51,.8); }
+.area:hover::before { border-color: rgba(217,190,130,.55); }
+.area-kicker { font: 600 .72rem var(--sans); letter-spacing: .22em; text-transform: uppercase; color: #D9BE82; }
+.area-name { font: 400 clamp(2.4rem, 5vw, 3.4rem)/1.05 var(--serif); background: var(--foil); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+.area-text { color: #B7C3D6; font-size: .96rem; max-width: 30em; }
+.area-link { margin-top: 10px; color: #F1DFAE; font-weight: 600; font-size: .92rem; letter-spacing: .03em; }
+@media (max-width: 720px) { .areas { grid-template-columns: 1fr; } .area { padding: 34px 26px 28px; } }
+@media (prefers-reduced-motion: reduce) { .area:hover { transform: none; } }
