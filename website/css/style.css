@@ -495,3 +495,17 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; }
 .form-alt a { font-weight: 600; }
 .form button[type=submit] { background: var(--foil); background-size: 200% 100%; border: 0; color: #0E1D36; transition: background-position .6s; }
 .form button[type=submit]:hover { background-position: 100% 0; }
+
+/* Contact card (replaces the enquiry form) */
+.contact-card { position: relative; align-self: stretch; display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 48px 44px;
+  background: radial-gradient(ellipse 80% 90% at 90% 0%, #1E3A66, transparent 60%), linear-gradient(165deg, #13284A, #0C1A33); border: 1px solid rgba(217,190,130,.5); color: #B7C3D6; }
+.contact-card::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(217,190,130,.2); pointer-events: none; }
+.cc-kicker { margin: 0; font: 600 .72rem var(--sans); letter-spacing: .22em; text-transform: uppercase; color: #D9BE82; }
+.cc-phone { font: 400 clamp(2rem, 4.4vw, 2.9rem)/1.1 var(--serif); text-decoration: none; background: var(--foil); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; width: max-content; max-width: 100%; }
+.cc-hours { margin: 0; color: #D5DCE8; letter-spacing: .04em; }
+.cc-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0 8px; position: relative; }
+.cc-actions .btn { background: var(--foil); background-size: 200% 100%; border: 0; color: #0E1D36; }
+.cc-actions .btn-ghost { background: transparent; color: #FBF8F1; border: 1px solid rgba(251,248,241,.4); }
+.cc-actions .btn-ghost:hover { background: rgba(251,248,241,.08); border-color: #FBF8F1; }
+.cc-note { margin: 8px 0 0; font-size: .9rem; line-height: 1.65; color: #9FB0C8; }
+@media (max-width: 560px) { .contact-card { padding: 34px 24px; } .cc-actions .btn { flex: 1 1 auto; } }
