@@ -397,3 +397,75 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; }
 
 @media (max-width: 880px) { .hero-art { width: 120%; right: -30%; opacity: .14; } }
 @media (max-width: 560px) { .statement { padding: 56px 0; } }
+
+/* ================= Royal finish: navy, gold foil, ornaments ================= */
+:root {
+  --foil: linear-gradient(100deg, #B8893A 0%, #E9D29A 28%, #C79A4B 52%, #F1DFAE 74%, #B8893A 100%);
+  --royal: #0E1F3D;
+}
+/* Header in royal navy with a gold hairline */
+.site-header { background: rgba(14,31,61,.97); border-bottom: 1px solid rgba(217,190,130,.45); }
+.brand { color: #FBF8F1; }
+.brand small { color: #D9BE82; letter-spacing: .08em; }
+.nav a:not(.btn) { color: #D5DCE8; }
+.nav a:not(.btn):hover { color: #F1DFAE; border-color: #D9BE82; }
+.site-header .btn { background: var(--foil); background-size: 200% 100%; border: 0; color: #0E1D36; }
+.site-header .btn:hover { background-position: 100% 0; }
+.menu-toggle { background: transparent; border-color: rgba(217,190,130,.5); }
+.menu-toggle span, .menu-toggle span::before, .menu-toggle span::after { background: #F1DFAE; }
+.menu-toggle[aria-expanded="true"] span { background: transparent; }
+@media (max-width: 880px) {
+  .nav { background: var(--royal); border-bottom: 1px solid rgba(217,190,130,.45); }
+  .nav a:not(.btn) { border-bottom-color: rgba(255,255,255,.08); }
+}
+
+/* Gold foil accents */
+.hero h1 em, .strip b, .p-value, .service .num, .banks li::before {
+  background: var(--foil); -webkit-background-clip: text; background-clip: text; color: transparent !important; -webkit-text-fill-color: transparent;
+}
+.hero .btn:not(.btn-ghost) { background: var(--foil); background-size: 200% 100%; border: 0; transition: background-position .6s; }
+.hero .btn:not(.btn-ghost):hover { background-position: 100% 0; }
+.service .num { font-size: 1.9rem; letter-spacing: .04em; }
+.banks li::before { content: counter(b, upper-roman); min-width: 2.2em; }
+.steps li::before { content: counter(s, upper-roman); width: 34px; height: 34px; font-size: .8rem; }
+
+/* Centered section titles with an ornament */
+.section-head { margin-inline: auto; text-align: center; }
+.section-head .eyebrow { justify-content: center; }
+.section-head .eyebrow::after { content: ""; width: 28px; height: 1px; background: currentColor; }
+.section-head h2::after {
+  content: ""; display: block; width: 120px; height: 12px; margin: 18px auto 0;
+  background:
+    linear-gradient(90deg, transparent, #C9A961) left center / 50px 1px no-repeat,
+    linear-gradient(270deg, transparent, #C9A961) right center / 50px 1px no-repeat;
+  position: relative;
+}
+.section-head h2 { position: relative; }
+.section-head h2::before {
+  content: ""; position: absolute; left: 50%; bottom: 2px; width: 7px; height: 7px; transform: translateX(-50%) rotate(45deg);
+  border: 1px solid #C9A961; background: var(--paper);
+}
+.dark .section-head h2::before { background: #13284A; }
+#collaborate .btn { display: flex; width: max-content; margin: 0 auto; }
+
+/* Framed panels */
+.cred-table, .form { position: relative; }
+.cred-table::before, .form::before { content: ""; position: absolute; inset: 6px; border: 1px solid #EFE7D6; pointer-events: none; }
+.cred-table th { font-family: var(--serif); font-weight: 500; font-size: 1rem; }
+
+/* Statement with a large gold quotation mark */
+.statement { background: linear-gradient(180deg, #F7F3EA, #F2ECDF); }
+.quote::before { content: "“"; display: block; font: 400 4.5rem/0.6 var(--serif); margin-bottom: 18px;
+  background: var(--foil); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Footer */
+.site-footer { background: var(--royal); border-top: 3px double rgba(217,190,130,.55); }
+.f-brand { color: #F1DFAE; }
+
+/* Inner pages */
+.page-hero { background: radial-gradient(ellipse 70% 120% at 85% 0%, #1E3A66, transparent 60%), linear-gradient(165deg, #12264A, #0C1A33); border-bottom: 1px solid rgba(217,190,130,.4); }
+.page-hero h1 { color: #FBF8F1; }
+.crumbs, .crumbs a { color: #D9BE82; }
+.article h2 { position: relative; padding-left: 18px; }
+.article h2::before { content: ""; position: absolute; left: 0; top: .5em; width: 7px; height: 7px; transform: rotate(45deg); border: 1px solid #C9A961; }
+.cta-box .btn { background: var(--foil); border: 0; color: #0E1D36; }
