@@ -484,3 +484,14 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; }
 .area-link { margin-top: 10px; color: #F1DFAE; font-weight: 600; font-size: .92rem; letter-spacing: .03em; }
 @media (max-width: 720px) { .areas { grid-template-columns: 1fr; } .area { padding: 34px 26px 28px; } }
 @media (prefers-reduced-motion: reduce) { .area:hover { transform: none; } }
+
+/* Form fixes */
+.form label > span:first-child { display: block; }
+.form .check { display: flex !important; align-items: flex-start; gap: 12px !important; }
+.form .check span { display: inline; font-size: .9rem; line-height: 1.55; letter-spacing: 0; }
+.form [hidden] { display: none !important; }
+.form-tip { margin: 0; font-size: .86rem; color: var(--muted); }
+.form-alt { margin: 0; font-size: .9rem; color: var(--muted); }
+.form-alt a { font-weight: 600; }
+.form button[type=submit] { background: var(--foil); background-size: 200% 100%; border: 0; color: #0E1D36; transition: background-position .6s; }
+.form button[type=submit]:hover { background-position: 100% 0; }

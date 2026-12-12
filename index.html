@@ -360,7 +360,7 @@
             <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
             <label>Mobile number<input name="phone" type="tel" autocomplete="tel" required maxlength="20" inputmode="tel"></label>
           </div>
-          <label>Email <span class="opt">(optional)</span><input name="email" type="email" autocomplete="email" maxlength="200"></label>
+          <label><span>Email <span class="opt">(optional)</span></span><input name="email" type="email" autocomplete="email" maxlength="200"></label>
           <div class="grid-2">
             <label>Service needed
               <select name="service" required>
@@ -387,16 +387,17 @@
           </div>
           <div class="grid-2">
             <label><span class="loc-label">Property location</span><input name="location" required maxlength="300" placeholder="Area, city"></label>
-            <label>Bank / firm / institution <span class="opt">(if any)</span><input name="institution" maxlength="150"></label>
+            <label><span>Bank / firm / institution <span class="opt">(if any)</span></span><input name="institution" maxlength="150"></label>
           </div>
           <label>Details<textarea name="message" rows="4" maxlength="3000" placeholder="Purpose of valuation, approximate area, any deadline"></textarea></label>
-          <label class="file">Documents <span class="opt">(optional · PDF, JPG or PNG · up to 5 files, 15 MB each)</span>
+          <label class="file"><span>Documents <span class="opt">(optional · PDF, JPG or PNG · up to 5 files, 15 MB each)</span></span>
             <input name="files" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic">
           </label>
           <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <label class="check"><input type="checkbox" name="consent" required> I agree that my details are used to respond to this enquiry, as described in the <a href="privacy.html">privacy notice</a>.</label>
+          <label class="check"><input type="checkbox" name="consent" required><span>I agree that my details are used to respond to this enquiry, as described in the <a href="privacy.html">privacy notice</a>.</span></label>
           <button class="btn" type="submit">Send enquiry</button>
           <p class="form-msg" role="status" aria-live="polite"></p>
+          <p class="form-alt">Prefer to call? <a href="tel:+919826244220">+91 98262 44220</a> · 9:00 am – 7:00 pm</p>
         </form>
       </div>
     </section>
