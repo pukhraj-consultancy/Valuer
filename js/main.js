@@ -1,6 +1,6 @@
 /* ===== Contact details ===== */
 const CONFIG = {
-  phone: "",   // e.g. "+91 98262 44200" – add once confirmed
+  phone: "+91 98262 44220",
   whatsapp: "", // digits only with country code, e.g. "919826244200"
   email: "harsshitgovindporwal77@gmail.com"
 };
