@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin – Pukhraj Engineering Consultancy</title>
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <form id="login" class="card login" hidden>
+    <img src="/assets/logo.svg" alt="" width="64" height="64">
+    <h1>Enquiries – Admin</h1>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <button type="submit">Sign in</button>
+    <p class="error" id="loginError" role="alert"></p>
+  </form>
+
+  <div id="app" hidden>
+    <header>
+      <img src="/assets/logo.svg" alt="" width="36" height="36">
+      <h1>Enquiries</h1>
+      <a id="export" href="/api/admin/export">Export CSV</a>
+      <button id="logout">Sign out</button>
+    </header>
+    <main>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search name, phone, location, bank…" aria-label="Search">
+        <span id="count"></span>
+        <button id="refresh">Refresh</button>
+      </div>
+      <div id="list"></div>
+    </main>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pukhraj Engineering Consultancy">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#14294A"/>
+  <rect x="7" y="7" width="50" height="50" rx="6" fill="none" stroke="#C9A961" stroke-width="1.2" opacity=".7"/>
+  <!-- building outline -->
+  <path d="M16 46V28l10-7v25M26 46V18h14v28M40 46V30h8v16" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M30 24h6M30 30h6M30 36h6" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+  <!-- measuring line -->
+  <path d="M12 51h40" stroke="#C9A961" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M12 48.5v5M22 49.5v3M32 48.5v5M42 49.5v3M52 48.5v5" stroke="#C9A961" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

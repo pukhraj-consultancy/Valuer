@@ -1,0 +1,11 @@
+# Secrets and stored enquiries – never commit
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.db-*
+
+# Personal documents and internal notes
+*.pdf
+Website Plan*.md
