@@ -472,8 +472,7 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.15; }
 
 /* Areas we serve */
 .areas-sec { background: linear-gradient(180deg, var(--paper), #F6F1E6); }
-.areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
-@media (max-width: 1000px) and (min-width: 721px) { .areas { grid-template-columns: 1fr 1fr; } }
+.areas { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .area { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 44px 40px 36px; text-decoration: none; color: inherit;
   background: linear-gradient(165deg, #13284A, #0C1A33); border: 1px solid rgba(217,190,130,.5); overflow: hidden; transition: transform .35s, box-shadow .35s; }
 .area::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(217,190,130,.2); pointer-events: none; transition: border-color .35s; }
